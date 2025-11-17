@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portafolio | Mariana Arias Desarrolladora Web">
+    <meta name="description" content="Portafolio | Juan David Ramos Cadena Desarrollador Web">
     <meta name="robots" content="index,follow">
 
     <title>Juan David Ramos Cadena | Desarrollador Front-End y Backend</title>
@@ -43,6 +43,247 @@
         #principal{
             color: rgba(255, 255, 255, 0.219);
         }
+        
+        /* Estilos para la sección de experiencia profesional */
+        .experiencia-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            padding: 40px 20px;
+        }
+        
+        .logo-empresa {
+            width: 120px;
+            height: auto;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+            filter: brightness(0.9);
+        }
+        
+        .logo-empresa:hover {
+            transform: scale(1.1);
+            filter: brightness(1);
+        }
+        
+        /* Ajuste para logos más pequeños */
+        .logo-empresa.pequeno {
+            width: 100px;
+        }
+
+        /* NUEVOS ESTILOS PARA LA SECCIÓN DE CONTACTO */
+        .contacto-moderno {
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #0a0f2b 0%, #1a237e 50%, #283593 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contacto-moderno::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(41, 98, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(0, 184, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(100, 181, 246, 0.05) 0%, transparent 50%);
+            z-index: 1;
+        }
+
+        .contacto-moderno h1 {
+            text-align: center;
+            color: white;
+            font-size: 3rem;
+            margin-bottom: 50px;
+            position: relative;
+            z-index: 2;
+            text-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .container-contacto-moderno {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .info-contacto {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        .info-contacto h3 {
+            color: white;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #64b5f6, #2979ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .info-contacto p {
+            color: #e3f2fd;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+
+        .detalles-contacto {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .detalle-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            color: #bbdefb;
+        }
+
+        .detalle-item i {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(45deg, #2979ff, #64b5f6);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        .formulario-contacto {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .formulario-contacto h3 {
+            color: #1a237e;
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .grupo-formulario {
+            margin-bottom: 25px;
+        }
+
+        .grupo-formulario label {
+            display: block;
+            color: #1a237e;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .grupo-formulario input,
+        .grupo-formulario textarea {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e3f2fd;
+            border-radius: 12px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            background: white;
+            box-sizing: border-box;
+        }
+
+        .grupo-formulario input:focus,
+        .grupo-formulario textarea:focus {
+            outline: none;
+            border-color: #2979ff;
+            box-shadow: 0 0 0 3px rgba(41, 121, 255, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .grupo-formulario textarea {
+            resize: vertical;
+            min-height: 120px;
+            font-family: inherit;
+        }
+
+        .btn-enviar-moderno {
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(45deg, #2979ff, #00b0ff);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 15px rgba(41, 121, 255, 0.3);
+        }
+
+        .btn-enviar-moderno:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(41, 121, 255, 0.4);
+            background: linear-gradient(45deg, #1565c0, #0091ea);
+        }
+
+        .btn-enviar-moderno:active {
+            transform: translateY(-1px);
+        }
+
+        .redes-contacto {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+            justify-content: center;
+        }
+
+        .red-social {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(45deg, #2979ff, #64b5f6);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+        }
+
+        .red-social:hover {
+            transform: translateY(-3px) scale(1.1);
+            box-shadow: 0 8px 20px rgba(41, 121, 255, 0.4);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container-contacto-moderno {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .contacto-moderno h1 {
+                font-size: 2.5rem;
+            }
+            
+            .info-contacto,
+            .formulario-contacto {
+                padding: 30px 20px;
+            }
+        }
     </style>
 </head>
 
@@ -60,25 +301,19 @@
             <a href="#sobreMi" data-section="menu" data-value="item2">Sobre mí</a>
             <a href="#habilidades" data-section="menu" data-value="item3">Habilidades</a>
             <a href="#formacion" data-section="menu" data-value="item4">Formación</a>
-            <a href="#proyectos" data-section="menu" data-value="item5">Proyectos</a>
-            <a href="#contacto" data-section="menu" data-value="item6">Contacto</a>
+            <a href="#experiencia" data-section="menu" data-value="item5">Experiencia</a>
+            <a href="#proyectos" data-section="menu" data-value="item6">Proyectos</a>
+            <a href="#contacto" data-section="menu" data-value="item7">Contacto</a>
 
             <!-- Idiomas de la página -->
             <div id="flags" class="flags">
                 <div class="flags__item" data-language="es">
                     <img src="./assets/images/bolivia.png" alt="Español/Spain">
                 </div>
-                           <!-- <div class="flags__item" data-language="en">
-                    <img src="./assets/images/icon-en.png" alt="Inglés/English">
-                </div>-->
             </div>
         </nav>
 
-        <div id="button" class="btn not-active">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
+        
     </header>
     
     <main id="principal">
@@ -248,7 +483,33 @@
                         <p>2024</p>
                     </div>
                 </div>
+            </div>
+        </section>
+        
+        <!-- EXPERIENCIA LABORAL -->
+        <section class="formacion" id="experiencia">
+            <h1 data-section="formacion" data-value="title" data-aos="fade-up">Experiencia Profesional</h1>
 
+            <div class="experiencia-container">
+                <div data-aos="fade-down" data-aos-easing="linear" data-aos-duration="500">
+                    <img class="logo-empresa" src="./assets/images/CEC.png" alt="Logo - CEC">
+                </div>
+
+                <div data-aos="fade-down" data-aos-easing="linear" data-aos-duration="700">
+                    <img class="logo-empresa" src="./assets/images/VMOTORS.png" alt="Logo - VMotors">
+                </div>
+
+                <div data-aos="fade-down" data-aos-easing="linear" data-aos-duration="900">
+                    <img class="logo-empresa pequeno" src="./assets/images/PANCASERO.png" alt="Logo - Pancasero">
+                </div>
+                
+                <div data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1000">
+                    <img class="logo-empresa pequeno" src="./assets/images/checkcode.png" alt="Logo - Checkcode">
+                </div>
+                
+                <div data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1100">
+                    <img class="logo-empresa pequeno" src="./assets/images/DDELP.png" alt="Logo - DDELP">
+                </div>
             </div>
         </section>
 
@@ -463,28 +724,76 @@
             </div> 
         </section>
 
-        <!-- Contacto -->
-        <section class="contacto" id="contacto">
+        <!-- Contacto Moderno -->
+        <section class="contacto-moderno" id="contacto">
             <h1 data-section="contacto" data-value="title" data-aos="fade-up">Contacto</h1>
 
-            <div class="container_box--contacto" data-aos="fade-up" data-aos-anchor-placement="center-bottom">
-    
-                <div class="container--contacto">
-                    <div class="container_text--contacto">
-                        <p data-section="contacto" data-value="text">Completa el siguiente formulario y me pondré en contacto contigo lo antes posible.</p>
-                    </div>
-                   
-                    <form  action="enviar.php" method="post" id="form" class="form-contact" name="contacto-portafolio" netlify>
-                        <input id="nombre" type="text" name="name" placeholder="Nombre" required>
-                        <input id="email" type="email" name="email" placeholder="E-mail" required>
-                        <input id="asunto" type="text" name="asuntos" placeholder="Asunto" required>
-                        <textarea id="mensaje" cols="20" rows="4" name="message" placeholder="Mensaje " required></textarea>
-    
-                        <div class="btn_form--contacto">
-                            <button id="btn-enviar" type="submit" data-section="contacto" data-value="btn-enviar">Enviar</button>
+            <div class="container-contacto-moderno" data-aos="fade-up" data-aos-anchor-placement="center-bottom">
+                <!-- Información de Contacto -->
+                <div class="info-contacto" data-aos="fade-right">
+                    <h3>¡Hablemos!</h3>
+                    <p>¿Tienes un proyecto en mente? Estoy listo para ayudarte a hacerlo realidad. Contáctame y trabajemos juntos para crear algo extraordinario.</p>
+                    
+                    <div class="detalles-contacto">
+                        <div class="detalle-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>j.david.jdrc21@gmail.com</span>
                         </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+591 75883267</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>La Paz, Bolivia</span>
+                        </div>
+                    </div>
+
+                    <div class="redes-contacto">
+                        <a href="https://www.linkedin.com/in/juan-david-ramos-cadena-2a8474a7/" class="red-social" target="_blank">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/devjuandavid" class="red-social" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=100004817266611" class="red-social" target="_blank">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://codepen.io/Juan-Da-Cadena" class="red-social" target="_blank">
+                            <i class="fab fa-codepen"></i>
+                        </a>
+                    </div>
+                </div>
+
+                                <!-- Formulario de Contacto -->
+                <div class="formulario-contacto" data-aos="fade-left">
+                    <h3>Envíame un Mensaje</h3>
+                    <!-- QUITA netlify y action, solo deja así: -->
+                    <form id="form" name="contacto-portafolio">
+                        <div class="grupo-formulario">
+                            <label for="nombre">Nombre Completo</label>
+                            <input type="text" id="nombre" name="name" placeholder="Tu nombre" required>
+                        </div>
+                        
+                        <div class="grupo-formulario">
+                            <label for="email">Correo Electrónico</label>
+                            <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                        </div>
+                        
+                        <div class="grupo-formulario">
+                            <label for="asunto">Asunto</label>
+                            <input type="text" id="asunto" name="asuntos" placeholder="¿En qué puedo ayudarte?" required>
+                        </div>
+                        
+                        <div class="grupo-formulario">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="message" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-enviar-moderno">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                        </button>
                     </form>
-              
                 </div>
             </div>
         </section>
@@ -652,6 +961,48 @@
                 "retina_detect": true
             }
         )
+    </script>
+    <!-- EmailJS SDK -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <script>
+        // Inicializar EmailJS - REEMPLAZA CON TUS DATOS REALES
+        emailjs.init("NJLfz78LP1uwUtySg");
+        
+        // Función para enviar el formulario
+        document.getElementById('form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            // Mostrar loading en el botón
+            const submitBtn = this.querySelector('.btn-enviar-moderno');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Enviando...';
+            submitBtn.disabled = true;
+            
+            // Preparar los parámetros
+            const templateParams = {
+                name: document.getElementById('nombre').value,
+                email: document.getElementById('email').value,
+                asuntos: document.getElementById('asunto').value,
+                message: document.getElementById('mensaje').value
+            };
+            
+            // Enviar el email
+            emailjs.send('service_em39wsq', 'template_gywfcvh', templateParams)
+                .then(function(response) {
+                    console.log('SUCCESS!', response.status, response.text);
+                    alert('✅ Mensaje enviado correctamente. ¡Te contactaré pronto!');
+                    document.getElementById('form').reset();
+                }, function(error) {
+                    console.log('FAILED...', error);
+                    alert('❌ Error al enviar el mensaje. Por favor, inténtalo de nuevo o contáctame directamente por email.');
+                })
+                .finally(function() {
+                    // Restaurar el botón
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                });
+        });
     </script>
 </body>
 </html>
